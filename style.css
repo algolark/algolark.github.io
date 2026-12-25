@@ -1,0 +1,76 @@
+:root {
+  --background: #ffffff;
+  --text: #14181f;
+  --muted: #5c6370;
+  --border: #d0d3d9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #191919;
+    --text: #eaecf0;
+    --muted: #a0a5b0;
+    --border: #444444;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 1.25rem;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.6 ui-monospace, Menlo, Consolas, monospace;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.github {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+}
+
+.github:hover,
+.github:focus-visible {
+  border-color: currentColor;
+  color: var(--text);
+}
+
+.github svg {
+  width: 18px;
+  height: 18px;
+}
+
+main {
+  width: min(26rem, 100%);
+  margin: auto;
+  padding-bottom: 36px;
+  text-align: center;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.soon {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
